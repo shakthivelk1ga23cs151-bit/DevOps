@@ -1,0 +1,4 @@
+// Commands for React js
+
+docker build -t react-docker .
+ docker run -p 5173:5173 -v ${PWD}:/app -v /app/node_modules react-docker
